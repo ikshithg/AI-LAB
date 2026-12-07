@@ -36,4 +36,4 @@ b = tuple(input("Enter second expression: ").replace("(", " ").replace(")", "").
 print("Substitution:", unify(a, b))
 
 
-print("1WA24CS084_BHARGAV DALVI")
+print("1WA24CS120 GV Ikshith")
