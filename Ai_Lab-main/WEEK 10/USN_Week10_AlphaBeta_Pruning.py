@@ -110,7 +110,7 @@
         "print(\"Optimal value:\", result)\n",
         "\n",
         "\n",
-        "print(\"1WA24CS084_BHARGAV DALVI\")\n"
+        "print(\"1WA24CS120_GV IKSHITH\")\n"
       ]
     }
   ]
